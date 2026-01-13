@@ -1,0 +1,100 @@
+{
+  "root": {
+    "type": "Layout",
+    "data": {
+      "children": [
+        "block-bbd290da-bf72-44f7-a543-4eb78c7dd555",
+        "block-2be2fbcd-9ea2-42ba-8c5b-cc1789906ec6",
+        "block-3b90235f-4e03-49d1-b212-349a5a229e2c",
+        "block-8cf7e60d-05fd-4533-ba83-19dd76bc331f",
+        "block-1fccf29d-a20a-4be0-bfd0-bac12ff4593f"
+      ],
+      "global": { "rounded": "md" },
+      "cssVars": {
+        "textAlign": "start",
+        "primary": "#000000",
+        "rounded": "0.5rem",
+        "font": "Inter"
+      }
+    }
+  },
+  "block-8cf7e60d-05fd-4533-ba83-19dd76bc331f": {
+    "data": {
+      "label": "Company Info",
+      "placeholder": "Enter company information",
+      "value": "WiPass Guest Portal",
+      "fontFamily": "Inter"
+    },
+    "type": "CompanyInfo"
+  },
+  "block-2be2fbcd-9ea2-42ba-8c5b-cc1789906ec6": {
+    "data": {
+      "label": "Streaming Service",
+      "placeholder": "Enter streaming service configuration",
+      "filters": [],
+      "channels": [],
+      "document": {
+        "heading": {
+          "type": "Title",
+          "data": { "text": "Pick a service", "label": "Title", "level": "h2", "cssVars": {}, "style": {} }
+        },
+        "main": {
+          "type": "AllStreaming",
+          "data": {
+            "label": "",
+            "placeholder": "",
+            "cssVars": {},
+            "style": {},
+            "filters": [[[ "{{1}}", "eq", "" ]]],
+            "channels": ["netflix", "youtube", "disney-plus", "spotify", "amazon-prime"]
+          }
+        },
+        "root": { "type": "Layout", "data": { "children": ["heading", "main"], "cssVars": {}, "meta": {} } }
+      }
+    },
+    "type": "Streaming"
+  },
+  "block-3b90235f-4e03-49d1-b212-349a5a229e2c": {
+    "data": {
+      "label": "Social Media",
+      "value": [],
+      "items": [
+        "https://linkedin.com/company/wipass/",
+        "https://instagram.com/wipass_official"
+      ],
+      "placeholder": "Enter social media link"
+    },
+    "type": "SocialMedia"
+  },
+  "block-1fccf29d-a20a-4be0-bfd0-bac12ff4593f": {
+    "data": {
+      "label": "Title",
+      "level": "h1",
+      "style": {
+        "padding": { "top": 18, "bottom": 18, "left": 0, "right": 0 },
+        "textAlign": "center",
+        "color": "#0b0b0d",
+        "backgroundColor": "#b7ff6a",
+        "fontFamily": "Inter"
+      },
+      "text": "Spa",
+      "url": "spa.com"
+    },
+    "type": "Card"
+  },
+  "block-bbd290da-bf72-44f7-a543-4eb78c7dd555": {
+    "data": {
+      "label": "Title",
+      "level": "h2",
+      "style": {
+        "padding": { "top": 0, "bottom": 0, "left": 0, "right": 0 },
+        "color": "#ffffff",
+        "backgroundColor": "#1F80FF",
+        "fontFamily": "Inter",
+        "textAlign": "center"
+      },
+      "text": "Hola 👋"
+    },
+    "type": "Title"
+  }
+}
